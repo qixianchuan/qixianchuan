@@ -4,11 +4,11 @@ Java 后端与系统架构工程师，十余年企业级系统研发、架构设
 
 ## 技术专长
 
-- **企业级架构**：Java / Spring Boot / Spring Cloud Alibaba / WebFlux / Netty；并发编程、JVM 调优、分布式一致性、微服务治理与性能优化
-- **AI 应用工程**：LLM Provider 抽象与多模型动态路由、Function Calling 与 MCP 协议、RAG 混合检索（BM25 + pgvector + RRF + 重排）、AgenticRAG / GraphRAG、Agent 图状态机与 HITL、DAG 工作流、Guardrails 与成本治理
-- **数据治理与信创迁移**：数据资产盘点、元数据与数据质量、维度建模；异构数据库（Oracle / MySQL / PostgreSQL / OpenGauss / 达梦 DM8）迁移方案、CDC 实时同步与成对一致性核对
-- **大规模批处理**：配置化批量核算、分阶段异步流水线与 Outbox 事务一致性、幂等设计与分位耗时诊断；千万级大表索引生命周期与灌后并行回填
-- **云原生与安全**：Kubernetes（CKA / CKS）、容器化交付、可观测性（SkyWalking / Prometheus）、应用安全与供应链信任门控
+- **企业级架构**：把复杂业务拆成能独立演进的服务，又不让分布式本身成为负担。熟悉 Java / Spring Boot / Spring Cloud Alibaba / WebFlux / Netty，在并发、JVM 调优、分布式一致性与服务治理之间按业务代价做取舍。
+- **AI 应用工程**：把大模型从「能跑」做到「能上线」——以统一的 Provider 抽象与动态路由摆脱厂商绑定，用混合检索（BM25 + pgvector + RRF + 重排）与 AgenticRAG / GraphRAG 提升答案可靠性，再以图状态机、HITL 与成本护栏兜住生产风险。
+- **数据治理与信创迁移**：数据问题往往不是缺工具，而是口径、质量与血缘没人负责。从资产盘点、元数据到维度建模建立可度量的治理闭环；在 Oracle / MySQL / PostgreSQL / OpenGauss / 达梦 DM8 的异构迁移与 CDC 同步中，用成对一致性核对把「迁完了」变成「对得上」。
+- **大规模批处理**：海量跑批的难点不在算得快，而在失败后能精确地接着跑。以配置化核算内核、分阶段异步流水线与 Outbox 保事务一致性，配合幂等、分位耗时诊断与千万级大表索引生命周期管理，让吞吐与可恢复性兼得。
+- **云原生与安全**：把系统交给 K8s 不难，难的是在权限、隔离与可观测性都到位之后依然易于交付。结合 CKA / CKS 实践，把容器安全、应用安全与供应链信任门控做进部署链路，而不是事后补丁。
 
 ## 工程实践
 
@@ -45,11 +45,11 @@ Java backend and systems architect with over a decade of experience building, de
 
 ### Technical Focus
 
-- **Enterprise Architecture**: Java / Spring Boot / Spring Cloud Alibaba / WebFlux / Netty; concurrency, JVM tuning, distributed consistency, microservice governance, and performance engineering
-- **AI Application Engineering**: LLM provider abstraction and dynamic model routing, Function Calling and MCP, hybrid RAG (BM25 + pgvector + RRF + reranking), AgenticRAG / GraphRAG, agent state machines with HITL, DAG workflows, guardrails, and cost governance
-- **Data Governance & Platform Migration**: data asset catalogs, metadata and data quality, dimensional modeling; heterogeneous database migration (Oracle / MySQL / PostgreSQL / OpenGauss / DM8), CDC replication, and paired reconciliation
-- **Large-Scale Batch Processing**: configuration-driven batch engines, staged async pipelines with Outbox consistency, idempotency, percentile latency diagnostics, index lifecycle management, and parallel post-load backfill for tens-of-millions-row tables
-- **Cloud Native & Security**: Kubernetes (CKA / CKS), container delivery, observability (SkyWalking / Prometheus), application security, and supply-chain trust gates
+- **Enterprise Architecture**: splitting complex domains into services that evolve independently, without letting distributed complexity become the tax. Java / Spring Boot / Spring Cloud Alibaba / WebFlux / Netty, with pragmatic trade-offs across concurrency, JVM tuning, distributed consistency, and service governance.
+- **AI Application Engineering**: taking LLMs from "it works" to "it runs in production" — unified provider abstraction and dynamic routing to avoid vendor lock-in, hybrid retrieval (BM25 + pgvector + RRF + reranking) and AgenticRAG / GraphRAG for answer reliability, and state machines, HITL, and cost guardrails to bound operational risk.
+- **Data Governance & Platform Migration**: data problems are rarely a tooling gap; they are unowned definitions, quality, and lineage. I build measurable governance loops from asset catalogs and metadata to dimensional modeling, and turn heterogeneous migrations (Oracle / MySQL / PostgreSQL / OpenGauss / DM8) and CDC streams from "migrated" into "verified", column by column.
+- **Large-Scale Batch Processing**: the hard part of high-volume batch jobs is not speed — it is resuming precisely after failure. Configuration-driven engines, staged async pipelines, and Outbox consistency, paired with idempotency, percentile diagnostics, and index lifecycle management for tens-of-millions-row tables, keep throughput and recoverability in balance.
+- **Cloud Native & Security**: putting workloads on Kubernetes is easy; keeping isolation, least privilege, and observability intact while shipping fast is not. Drawing on CKA / CKS practice, I fold container security, application security, and supply-chain trust gates into the delivery path rather than bolting them on afterward.
 
 ### Selected Work
 
