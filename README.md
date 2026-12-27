@@ -27,9 +27,8 @@ In legacy core systems, the real battles are the ones where downtime and silent 
 
 ## Open Source
 
+- **[j-claude-code](https://github.com/qixianchuan/j-claude-code)**: a terminal AI coding assistant written in pure Java, with an autonomous agent loop, MCP integration, isolated sub-agents, lifecycle hooks, and GraalVM Native Image
 - **[frontend-kagebunshin](https://github.com/qixianchuan/frontend-kagebunshin)**: mirrors the look and content of public web pages into a local runtime, with multi-page capture, asset replay, and dual-viewport verification
-- **[windows-player](https://github.com/qixianchuan/windows-player)**: a Windows local video player built on C++20, Qt (QML), and a hand-written FFmpeg core for decoding, A/V sync, and GPU rendering; hardware decoding, danmaku, media library, and clip export
-- **[android-player](https://github.com/qixianchuan/android-player)**: a general-purpose Android video player with three switchable kernels (Media3 / ijkplayer / Cast), supporting local and network streams, subtitles, filters, picture-in-picture, and casting
 
 ## Contact
 
@@ -66,9 +65,8 @@ Java 后端与系统架构工程师，十余年企业级系统研发、架构设
 
 ## 开源项目
 
+- **[j-claude-code](https://github.com/qixianchuan/j-claude-code)**：纯 Java 终端 AI 编程助手，自主 Agent 循环、MCP 协议、子代理与生命周期 Hooks、GraalVM 原生编译
 - **[frontend-kagebunshin](https://github.com/qixianchuan/frontend-kagebunshin)**：前端影分身之术，将公开网页样式与内容镜像到本地运行，支持多页采集、素材回放与双视口校验
-- **[windows-player](https://github.com/qixianchuan/windows-player)**：Windows 本地视频播放器，C++20 + Qt (QML) + FFmpeg 自研解码、音视频同步与 GPU 渲染内核，支持硬解、弹幕、媒体库与片段导出
-- **[android-player](https://github.com/qixianchuan/android-player)**：通用 Android 视频播放器，Kotlin + Media3/ijkplayer/Cast 三内核，本地与网络流播放、字幕、滤镜、画中画与投屏
 
 ## 联系
 
