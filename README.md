@@ -21,9 +21,9 @@ Hi there 👋
 
 ## 开源项目
 
+- **[windows-player](https://github.com/qixianchuan/windows-player)**：Windows 本地视频播放器，C++20 + Qt(QML) + FFmpeg 自研解码、音视频同步与 GPU 渲染内核，支持硬解、弹幕、媒体库与片段导出，持续迭代至 R100
 - **[yiranpay](https://github.com/qixianchuan/yiranpay)**：聚合支付服务，聚合多种第三方支付通道，提供支付基础之上的多种衍生服务
-- **mybatis-mapper-code**：封装 MyBatis 官方代码生成器并集成 TKMyBatis，预置常用 CRUD，一键生成后可直接调用
-- Pinned 中的 Spring Boot / Spring Cloud 仓库是早年的学习与实战记录；账号里也收藏了大量开源项目作为技术索引，后续会把其中有价值的部分整理成带架构说明的完整项目。
+- **[mybatis-mapper-code](https://github.com/qixianchuan/mybatis-mapper-code)**：封装 MyBatis 官方代码生成器并集成 TKMyBatis，预置常用 CRUD，一键生成后可直接调用
 
 ## 交流
 
