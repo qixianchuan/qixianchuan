@@ -2,7 +2,7 @@
 
 Hi there 👋
 
-我是一名 Java 后端与系统架构方向的工程师，1988 年生，写代码十余年。长期关注企业存量系统的架构演进、数据治理与云原生落地，习惯从「能不能稳定交付上线」反推技术方案，而不是追新概念。
+我是一名 Java 后端与系统架构方向的工程师，写代码十余年。长期关注企业存量系统的架构演进、数据治理与云原生落地，习惯从「能不能稳定交付上线」反推技术方案，而不是追新概念。
 
 ## 我在做什么
 
@@ -16,12 +16,14 @@ Hi there 👋
 - 软考高级 · 系统架构设计师
 - 软考中级 · 数据库系统工程师
 - 软考中级 · 系统集成项目管理工程师
+- PMP · 项目管理专业人士资格认证
 - CDGA · 数据治理工程师 / CDGP · 数据治理专家
 - CKS · Certified Kubernetes Security Specialist
 
 ## 开源项目
 
 - **[windows-player](https://github.com/qixianchuan/windows-player)**：Windows 本地视频播放器，C++20 + Qt(QML) + FFmpeg 自研解码、音视频同步与 GPU 渲染内核，支持硬解、弹幕、媒体库与片段导出，持续迭代至 R100
+- **[android-player](https://github.com/qixianchuan/android-player)**：通用 Android 视频播放器，Kotlin + Media3/ijkplayer/Cast 三内核，本地与网络流播放、字幕、滤镜、画中画与投屏，已迭代至 R80
 - **[yiranpay](https://github.com/qixianchuan/yiranpay)**：聚合支付服务，聚合多种第三方支付通道，提供支付基础之上的多种衍生服务
 - **[mybatis-mapper-code](https://github.com/qixianchuan/mybatis-mapper-code)**：封装 MyBatis 官方代码生成器并集成 TKMyBatis，预置常用 CRUD，一键生成后可直接调用
 
