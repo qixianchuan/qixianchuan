@@ -1,0 +1,63 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 260" width="100%" role="img" aria-label="qixianchuan engineering milestones">
+  <defs>
+    <linearGradient id="card" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#0d1117"/>
+      <stop offset="100%" stop-color="#121b24"/>
+    </linearGradient>
+    <linearGradient id="bar" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#10b981"/>
+      <stop offset="100%" stop-color="#34d399"/>
+    </linearGradient>
+    <style>
+      text{font-family:ui-monospace,SFMono-Regular,Menlo,Consolas,monospace}
+      .k{font-size:11px;fill:#8b9fb0;letter-spacing:1.2px}
+      .v{font-size:26px;font-weight:700;fill:#34d399}
+      .u{font-size:12px;fill:#cbd5e1}
+    </style>
+  </defs>
+  <rect width="960" height="260" rx="18" fill="url(#card)" stroke="#22303d" stroke-width="1.5"/>
+  <rect x="0" y="0" width="960" height="40" rx="18" fill="#131f2a"/>
+  <rect x="0" y="26" width="960" height="14" fill="#131f2a"/>
+  <line x1="0" y1="40" x2="960" y2="40" stroke="#22303d"/>
+  <circle cx="22" cy="20" r="5" fill="#f87171"/>
+  <circle cx="40" cy="20" r="5" fill="#fbbf24"/>
+  <circle cx="58" cy="20" r="5" fill="#34d399"/>
+  <text x="78" y="25" font-size="13" fill="#9fb3c4">~/qixianchuan/milestones.log</text>
+  <text x="936" y="25" font-size="12" fill="#6b8577" text-anchor="end">BUILD · CRAFT · SHIP</text>
+
+  <!-- 6 stat tiles -->
+  <g>
+    <rect x="24" y="60" width="292" height="76" rx="12" fill="#16232e" stroke="#22303d"/>
+    <text x="42" y="84" class="k">CONTRIBUTIONS / LAST YEAR</text>
+    <text x="42" y="118" class="v">1,135</text>
+    <text x="148" y="118" class="u">commits</text>
+
+    <rect x="334" y="60" width="292" height="76" rx="12" fill="#16232e" stroke="#22303d"/>
+    <text x="352" y="84" class="k">UNIT TESTS · ALL GREEN</text>
+    <text x="352" y="118" class="v">5,785</text>
+    <text x="462" y="118" class="u">tests</text>
+
+    <rect x="644" y="60" width="292" height="76" rx="12" fill="#16232e" stroke="#22303d"/>
+    <text x="662" y="84" class="k">NATIVE BINARY · NO JDK</text>
+    <text x="662" y="118" class="v">57.4</text>
+    <text x="744" y="118" class="u">MB · 47–70 ms cold start</text>
+
+    <rect x="24" y="148" width="292" height="76" rx="12" fill="#16232e" stroke="#22303d"/>
+    <text x="42" y="172" class="k">REPOSITORIES / STARS</text>
+    <text x="42" y="206" class="v">439</text>
+    <text x="128" y="206" class="u">repos · 262 stars</text>
+
+    <rect x="334" y="148" width="292" height="76" rx="12" fill="#16232e" stroke="#22303d"/>
+    <text x="352" y="172" class="k">GATEWAY LOAD · STEADY</text>
+    <text x="352" y="206" class="v">2,000</text>
+    <text x="470" y="206" class="u">req/s × 10 s</text>
+
+    <rect x="644" y="148" width="292" height="76" rx="12" fill="#16232e" stroke="#22303d"/>
+    <text x="662" y="172" class="k">EXPERIENCE / TEAM</text>
+    <text x="662" y="206" class="v">10+</text>
+    <text x="730" y="206" class="u">years · led 20 engineers</text>
+  </g>
+
+  <rect x="24" y="238" width="912" height="4" rx="2" fill="#22303d"/>
+  <rect x="24" y="238" width="720" height="4" rx="2" fill="url(#bar)"/>
+</svg>

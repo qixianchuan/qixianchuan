@@ -24,11 +24,7 @@
 ## 📊 GitHub Stats
 
 <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=qixianchuan&show_icons=true&hide_border=true&theme=tokyonight&include_all_commits=true&count_private=true&title_color=34d399&icon_color=10b981&text_color=cbd5e1&bg_color=0d1117" alt="GitHub Stats" />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=qixianchuan&layout=compact&hide_border=true&theme=tokyonight&title_color=34d399&text_color=cbd5e1&bg_color=0d1117" alt="Top Languages" />
-</p>
-<p align="center">
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=qixianchuan&theme=tokyonight&hide_border=true&ring=10b981&fire=f59e0b&currStreakNum=34d399&sideNums=cbd5e1&sideLabels=94a3b8&dates=94a3b8&background=0d1117" alt="GitHub Streak" />
+  <img src="https://ghchart.rshah.org/10b981/qixianchuan" alt="Contribution Heatmap" />
 </p>
 
 ### 🏅 Highlights & Certifications
@@ -114,6 +110,19 @@ Java 后端与系统架构工程师，十余年企业级系统研发、架构设
 欢迎通过 GitHub Issue 或私信就架构设计、数据治理与企业 AI 落地展开交流。
 
 > 业精于勤荒于嬉，行成于思毁于随。
+
+---
+
+## 📈 Activity & Milestones
+
+<p align="center">
+  <img src="assets/activity.svg" alt="Activity Pulse & Achievements" width="100%" />
+</p>
+<p align="center">
+  <img src="assets/footer.svg" alt="Engineering Milestones" width="100%" />
+</p>
+
+> ⚡ 键盘不停，提交不止。下次见面，又多几个全绿的测试。
 
 <p align="center">
   <img src="https://komarev.com/ghpvc/?username=qixianchuan&label=PROFILE%20VIEWS&color=10b981&style=flat-square" alt="Profile Views" />

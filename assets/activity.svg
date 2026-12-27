@@ -1,0 +1,57 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 240" width="100%" role="img" aria-label="Activity pulse and achievements">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#0d1117"/>
+      <stop offset="100%" stop-color="#131d27"/>
+    </linearGradient>
+    <linearGradient id="pulse" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#065f46"/>
+      <stop offset="55%" stop-color="#10b981"/>
+      <stop offset="100%" stop-color="#6ee7b7"/>
+    </linearGradient>
+    <style>
+      text{font-family:ui-monospace,SFMono-Regular,Menlo,Consolas,monospace}
+      .t{font-size:13px;font-weight:700;fill:#34d399;letter-spacing:1px}
+      .m{font-size:11px;fill:#8b9fb0}
+      .b{font-size:12px;font-weight:700;fill:#e2e8f0}
+      .s{font-size:10px;fill:#94a3b8}
+    </style>
+  </defs>
+  <rect width="960" height="240" rx="18" fill="url(#bg)" stroke="#22303d" stroke-width="1.5"/>
+  <text x="24" y="32" class="t">ACTIVITY PULSE · 2026</text>
+  <text x="936" y="32" class="m" text-anchor="end">COMMIT · REVIEW · SHIP · REPEAT</text>
+
+  <!-- 活跃脉冲曲线（定性趋势，对应贡献图 9–12 月密集） -->
+  <g fill="none" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M24 112 L84 110 L144 113 L204 108 L264 111 L324 106 L384 109 L444 96 L504 104 L564 78 L624 92 L684 62 L744 74 L804 54 L864 66 L936 48" stroke="#1b3a32" stroke-width="10"/>
+    <path d="M24 112 L84 110 L144 113 L204 108 L264 111 L324 106 L384 109 L444 96 L504 104 L564 78 L624 92 L684 62 L744 74 L804 54 L864 66 L936 48" stroke="url(#pulse)" stroke-width="3"/>
+  </g>
+  <g fill="#34d399">
+    <circle cx="444" cy="96" r="3"/><circle cx="564" cy="78" r="3"/><circle cx="684" cy="62" r="3"/>
+    <circle cx="804" cy="54" r="4"/><circle cx="936" cy="48" r="4"/>
+  </g>
+  <text x="24" y="138" class="s">JAN</text><text x="444" y="138" class="s">SEP</text>
+  <text x="684" y="138" class="s">NOV</text><text x="912" y="138" class="s">DEC</text>
+
+  <!-- 奖杯墙（全部为可核对的公开数字/资质） -->
+  <text x="24" y="172" class="t">ACHIEVEMENTS</text>
+  <g>
+    <rect x="24" y="186" width="142" height="36" rx="8" fill="#16232e" stroke="#22303d"/>
+    <text x="36" y="209" class="b">1,135</text><text x="88" y="209" class="s">commits / yr</text>
+
+    <rect x="178" y="186" width="142" height="36" rx="8" fill="#16232e" stroke="#22303d"/>
+    <text x="190" y="209" class="b">439</text><text x="228" y="209" class="s">repos</text>
+
+    <rect x="332" y="186" width="142" height="36" rx="8" fill="#16232e" stroke="#22303d"/>
+    <text x="344" y="209" class="b">262</text><text x="382" y="209" class="s">stars</text>
+
+    <rect x="486" y="186" width="142" height="36" rx="8" fill="#16232e" stroke="#22303d"/>
+    <text x="498" y="209" class="b">5,785</text><text x="556" y="209" class="s">tests green</text>
+
+    <rect x="640" y="186" width="142" height="36" rx="8" fill="#16232e" stroke="#22303d"/>
+    <text x="652" y="209" class="b">CKS</text><text x="688" y="209" class="s">k8s security</text>
+
+    <rect x="794" y="186" width="142" height="36" rx="8" fill="#16232e" stroke="#22303d"/>
+    <text x="806" y="209" class="b">CDGP</text><text x="852" y="209" class="s">data gov.</text>
+  </g>
+</svg>
