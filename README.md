@@ -22,6 +22,7 @@ Hi there 👋
 
 ## 开源项目
 
+- **[frontend-kagebunshin](https://github.com/qixianchuan/frontend-kagebunshin)**：前端影分身之术，将公开网页样式与内容镜像到本地运行，支持多页采集、素材回放与双视口校验
 - **[windows-player](https://github.com/qixianchuan/windows-player)**：Windows 本地视频播放器，C++20 + Qt(QML) + FFmpeg 自研解码、音视频同步与 GPU 渲染内核，支持硬解、弹幕、媒体库与片段导出，持续迭代至 R100
 - **[android-player](https://github.com/qixianchuan/android-player)**：通用 Android 视频播放器，Kotlin + Media3/ijkplayer/Cast 三内核，本地与网络流播放、字幕、滤镜、画中画与投屏，已迭代至 R80
 - **[yiranpay](https://github.com/qixianchuan/yiranpay)**：聚合支付服务，聚合多种第三方支付通道，提供支付基础之上的多种衍生服务
